@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0b0b0f;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 50px;
+}
+
+.hero span {
+  color: #7b61ff;
+}
+
+.btn {
+  background: #7b61ff;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn-outline {
+  border: 1px solid white;
+  padding: 10px 20px;
+}
+
+.services {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.service-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  padding: 30px;
+  background: #111;
+  border-radius: 10px;
+}
+
+.card.active {
+  background: #7b61ff;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 50px;
+}
+
+.stat {
+  padding: 20px;
+  border: 1px dashed #444;
+}
+
+.projects {
+  padding: 50px;
+}
+
+.project {
+  display: flex;
+  background: #111;
+  padding: 20px;
+  margin-bottom: 20px;
+}

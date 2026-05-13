@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Abie Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h2>AZM Creative</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Project</a>
+    <a href="#">Blog</a>
+    <a href="#" class="btn">Contact Me</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <p>Hello Buds</p>
+    <h1>I am <span>Abie Zakky Murdhani</span></h1>
+    <p>UI / UX Design Enthusiast</p>
+    <p class="desc">
+      Saya adalah seseorang yang memiliki minat besar dalam desain...
+    </p>
+    <div class="buttons">
+      <a href="#" class="btn">Download CV</a>
+      <a href="#" class="btn-outline">More</a>
+    </div>
+  </div>
+
+  <div class="hero-img">
+    <img src="img/profile.png" alt="">
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <h2>Creates Professional Design That’s Oriented Towards Client Needs</h2>
+
+  <div class="service-box">
+    <div class="card">UI Design</div>
+    <div class="card active">Mobile App Design</div>
+    <div class="card">Web Design</div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stat">05<br>Clients Done</div>
+  <div class="stat active">03<br>Completed Projects</div>
+  <div class="stat">4.5<br>Rating</div>
+  <div class="stat">06<br>Months Experience</div>
+</section>
+
+<!-- PROJECT -->
+<section class="projects">
+  <h2>Latest Project</h2>
+
+  <div class="project">
+    <img src="img/p1.png">
+    <div>
+      <h3>Wedding Invitation Design</h3>
+      <a href="#">View Details</a>
+    </div>
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <p>Have any project in mind?</p>
+  <a href="#" class="btn">Contact Me</a>
+</section>
+
+<!-- WHY HIRE -->
+<section class="why">
+  <h2>Why Hire Me</h2>
+  <div class="why-box">
+    <div>Workaholic</div>
+    <div>Communicative</div>
+    <div>Cooperative</div>
+    <div>Perfectionist</div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="testi">
+  <h2>What Do They Say About Me</h2>
+</section>
+
+<!-- SKILLS -->
+<section class="skills">
+  <h2>Tools and Skills</h2>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <h2>Get in Touch</h2>
+</section>
+
+</body>
+</html>
